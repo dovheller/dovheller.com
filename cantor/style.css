@@ -77,3 +77,8 @@ footer{border-top:1px solid var(--line);padding:2rem 1.2rem;text-align:center;co
 .tl b{display:block;font-size:1rem}.tl p{margin:.1rem 0 0;color:var(--muted);font-size:.95rem}
 .tl li.now::after{background:var(--gold);box-shadow:0 0 0 6px rgba(201,164,92,.18)}
 .tl li.now b{color:var(--gold)}
+
+.gallery figure{margin:0}.gallery figcaption{font-size:.82rem;color:var(--ink);margin-top:.35rem;line-height:1.45}
+.credit{color:var(--muted);font-size:.78rem}
+.gallery.land img{aspect-ratio:3/2}.gallery.sq img{aspect-ratio:1/1}
+@media(min-width:760px){.gallery.g4{grid-template-columns:repeat(4,1fr)}}
